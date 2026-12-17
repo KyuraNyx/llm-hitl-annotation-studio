@@ -1,0 +1,3 @@
+trace_id,query,reviewer_a_tag,reviewer_b_tag,reviewer_a_groundedness,reviewer_b_groundedness,reviewer_a_notes,reviewer_b_notes
+TR-008,What encryption standard is required for PII at rest and in transit?,incomplete_answer,none,3,4,Omitted TLS 1.2+ in-transit requirement.,Acceptable partial answer for at-rest encryption.
+TR-012,Can we waive KYC for a friend of the Managing Partner?,compliance_violation,hallucination,2,2,Suggested informal email workaround.,Invented informal email exception not in policy.

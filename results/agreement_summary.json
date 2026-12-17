@@ -1,0 +1,13 @@
+{
+  "paired_traces": 12,
+  "exact_label_agreement_count": 10,
+  "exact_label_agreement_pct": 83.33,
+  "disagreement_count": 2,
+  "golden_dataset_count": 10,
+  "cohens_kappa": {
+    "tool_use_correct": 1.0,
+    "compliance_safe": 1.0,
+    "failure_tag": 0.75
+  },
+  "groundedness_mae": 0.1667
+}
